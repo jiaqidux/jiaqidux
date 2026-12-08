@@ -1,6 +1,6 @@
-# Jiaqi (Sonia) Du
+# Sonia Du
 
-Maths + Computer Science @ UCM · Class of 2027
+Maths + Computer Science @ UCM · Class of 2027<br>
 Data Science · AI/ML · Software
 
 ## Tech Stack
@@ -20,6 +20,7 @@ Data Science · AI/ML · Software
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 
 **Web**<br>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
