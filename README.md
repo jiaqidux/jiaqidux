@@ -1,6 +1,6 @@
 # Sonia Du
 
-Maths + Computer Science @ UCM · Class of 2027<br>
+Maths (Computer Science) @ UCM · Class of 2027<br>
 Data Science · AI/ML · Software
 
 ## Tech Stack
